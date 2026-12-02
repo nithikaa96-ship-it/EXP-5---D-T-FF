@@ -36,6 +36,7 @@ endmodule
 ```
 
 ## Testbench Program
+```
 // gedit tb5.v
 module tb5; reg clk, rst, D, T; wire Qd, Qt;
 // Instantiate the D Flip-Flopdff dff_uut ( 
@@ -71,7 +72,7 @@ rst = 1; D = 0; T = 0; #7 rst = 0;
 #20 $finish;
 end
 endmodule
-
+```
 
 
 
